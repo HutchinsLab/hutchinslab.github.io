@@ -9,7 +9,7 @@ author_profile: true
 
 ### [iCite profile](https://icite.od.nih.gov/results?searchId=5a647f23135d423bbd3e8f06ab04f623)
 
-Pan Z and **Hutchins BI** (2026) **Quantifying structural vulnerabilities and resilience to research integrity risks in biomedical research networks**, *bioRxiv* doi: [10.64898/2026.06.26.734852](https://doi.org/10.64898/2026.06.26.734852)
+Pan Z and **Hutchins BI** (2026) **Latent yet largely unrealized structural vulnerabilities to retracted findings in biomedical research networks**, *bioRxiv* doi: [10.64898/2026.06.26.734852](https://doi.org/10.64898/2026.06.26.734852)
 
 Hong X, **Hutchins BI** and Ni C (2026) **Biomedical researchers use preprints for speed, but hesitate to credit them in evaluation**, *eLife* doi: [10.7554/eLife.113169](https://doi.org/10.7554/eLife.113169)
 
